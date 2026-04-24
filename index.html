@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Space Explorer</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="space"></canvas>
+
+<nav class="navbar">
+  <div class="logo">🚀Astryx</div>
+  <div class="links">
+    <a href="#home">Home</a>
+    <a href="#planets">Planets</a>
+    <a href="#stars">Stars</a>
+    <a href="#discoveries">Discoveries</a>
+    <a href="https://www.nasa.gov" target="_blank">NASA</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <h1>Explore The Universe</h1>
+  <p>discover the secrets hidden among the planets</p>
+
+  <button onclick="document.getElementById('planets').scrollIntoView({behavior:'smooth'})">
+    Get Started
+  </button>
+</section>
+
+<section class="planet-intro">
+  <div class="intro-content">
+    <h2>The Milky Way Galaxy</h2>
+    <p>The Milky Way is the galaxy that contains our Solar System, including Earth and the Sun. It is a huge spiral-shaped collection of billions of stars, along with gas and dust, all held together by gravity. From Earth, it appears as a faint glowing band across the night sky. Our Solar System is located in one of its outer spiral arms, far from the center.</p>
+  </div>
+</section>
+
+<section class="section" id="planets">
+  <h2>Planets of the Solar System</h2>
+
+  <div class="grid">
+  <div class="card mercury">
+    <h2>Mercury</h2>
+    <p class="desc">The closest planet to the Sun and the smallest in the Solar System.</p>
+    <p><strong>Diameter:</strong> 4,880 km</p>
+    <p><strong>Gravity:</strong> 3.7 m/s²</p>
+    <p><strong>Temperature:</strong> -180°C to 430°C</p>
+    <p><strong>Day Length:</strong> 58.6 Earth days</p>
+    <p><strong>Year Length:</strong> 88 Earth days</p>
+  </div>
+
+  <div class="card venus">
+    <h2>Venus</h2>
+    <p class="desc">A very hot planet covered in thick toxic clouds.</p>
+    <p><strong>Diameter:</strong> 12,104 km</p>
+    <p><strong>Gravity:</strong> 8.87 m/s²</p>
+    <p><strong>Temperature:</strong> 465°C</p>
+    <p><strong>Day Length:</strong> 243 Earth days</p>
+    <p><strong>Year Length:</strong> 225 Earth days</p>
+  </div>
+  
+  <div class="card earth">
+    <h2>Earth</h2>
+    <p class="desc">The only known planet that supports life.</p>
+    <p><strong>Diameter:</strong> 12,742 km</p>
+    <p><strong>Gravity:</strong> 9.81 m/s²</p>
+    <p><strong>Temperature:</strong> -88°C to 58°C</p>
+    <p><strong>Day Length:</strong> 24 hours</p>
+    <p><strong>Year Length:</strong> 365 days</p>
+  </div>
+  
+  <div class="card mars">
+    <h2>Mars</h2>
+    <p class="desc">Known as the Red Planet due to its iron-rich surface.</p>
+    <p><strong>Diameter:</strong> 6,779 km</p>
+    <p><strong>Gravity:</strong> 3.72 m/s²</p>
+    <p><strong>Temperature:</strong> -125°C to 20°C</p>
+    <p><strong>Day Length:</strong> 24.6 hours</p>
+    <p><strong>Year Length:</strong> 687 days</p>
+  </div>
+  
+  <div class="card jupiter">
+    <h2>Jupiter</h2>
+    <p>The largest planet in the Solar System, known for its Great Red Spot.</p>
+    <p><strong>Diameter:</strong> 139,820 km</p>
+    <p><strong>Gravity:</strong> 24.79 m/s²</p>
+    <p><strong>Temperature:</strong> -145°C</p>
+    <p><strong>Day Length:</strong> 9.9 hours</p>
+    <p><strong>Year Length:</strong> 11.86 Earth years</p>
+  </div>
+  
+  <div class="card saturn">
+    <h2>Saturn</h2>
+    <p>Famous for its bright rings made of ice and rock.</p>
+    <p><strong>Diameter:</strong> 116,460 km</p>
+    <p><strong>Gravity:</strong> 10.44 m/s²</p>
+    <p><strong>Temperature:</strong> -178°C</p>
+    <p><strong>Day Length:</strong> 10.7 hours</p>
+    <p><strong>Year Length:</strong> 29.46 Earth years</p>
+  </div>
+
+  
+  <div class="card uranus">
+    <h2>Uranus</h2>
+    <p>An icy giant that rotates on its side.</p>
+    <p><strong>Diameter:</strong> 50,724 km</p>
+    <p><strong>Gravity:</strong> 8.69 m/s²</p>
+    <p><strong>Temperature:</strong> -224°C</p>
+    <p><strong>Day Length:</strong> 17.2 hours</p>
+    <p><strong>Year Length:</strong> 84 Earth years</p>
+  </div>
+
+  
+  <div class="card neptune">
+    <h2>Neptune</h2>
+    <p>The farthest planet, known for strong winds.</p>
+    <p><strong>Diameter:</strong> 49,244 km</p>
+    <p><strong>Gravity:</strong> 11.15 m/s²</p>
+    <p><strong>Temperature:</strong> -214°C</p>
+    <p><strong>Day Length:</strong> 16.1 hours</p>
+    <p><strong>Year Length:</strong> 164.8 Earth years</p>
+  </div>
+
+</div>
+</section>
+
+<section class="solar-section">
+  <div class="solar-card">
+    <h2>The Solar System</h2>
+    <p>
+      Our solar system is a vast and dynamic neighborhood centered around the Sun, a yellow dwarf star whose gravity holds everything from the largest planets to the smallest debris in orbit. It consists of eight major planets divided into two groups: the inner, rocky Terrestrial planets (Mercury, Venus, Earth, and Mars) and the outer, massive Gas and Ice Giants (Jupiter, Saturn, Uranus, and Neptune). Beyond these planets lie the asteroid belt, several dwarf planets like Pluto, and the icy reaches of the Kuiper Belt and Oort Cloud. This complex system, formed roughly 4.6 billion years ago, serves as a natural laboratory for understanding how planetary bodies evolve and where life might potentially exist beyond our own world.
+    </p>
+  </div>
+</section>
+
+<section class="threeD-section">
+  <div class="threeD-card">
+
+    <h2>3D Space View</h2>
+
+    <p>
+      Visualize planets in 3D space and explore motion and depth.
+    </p>
+
+    <a href="https://solarsystemin.netlify.app/" target="_blank">
+      <button type="button">Open 3D Version</button>
+    </a>
+
+  </div>
+</section>
+
+<section class="section" id="stars">
+
+  <h2>Stars & Universe</h2>
+
+  <div class="card stars">
+    <h3>What Are Stars?</h3>
+    <p>
+    Stars are massive, glowing spheres of plasma held together by their own gravity, functioning as the universe's primary engines of light and heat. At their cores, they perform nuclear fusion, a process that smashes hydrogen atoms together to create helium and release incredible amounts of energy. From their birth in clouds of gas called nebulae to their eventual deaths as white dwarfs or spectacular supernovas, stars create the heavy elements—like carbon and iron—that make up planets and life itself. Our own Sun is a medium-sized star, providing the essential energy that sustains all life on Earth.
+    </p>
+  </div>
+
+<section class="section" id="stars">
+
+  <h2>Some Notable Stars</h2>
+
+  <div class="grid">
+
+    <div class="card sun">
+      <h3>The Sun</h3>
+      <p>The Sun is a massive sphere of hot plasma at the heart of our solar system, containing 99.8% of its total mass. Through nuclear fusion in its core, it converts hydrogen into helium, releasing the vital light and heat that sustains all life on Earth. As a dynamic yellow dwarf star, its magnetic field drives solar flares and weather patterns that influence the entire space environment.</p>
+    </div>
+
+    <div class="card sirius">
+      <h3>Sirius</h3>
+      <p>Located in the constellation Canis Major, Sirius is the brightest star in the night sky. It is nearly twice as bright as any other star and has been used by ancient civilizations, like the Egyptians, to mark the flooding of the Nile and the start of their new year.</p>
+    </div>
+
+    <div class="card polaris">
+      <h3>Polaris(The North Star)</h3>
+      <p> While not the brightest star, Polaris is famous for its fixed position in the sky above the North Pole. Because it doesn't appear to move as the Earth rotates, it has served as the ultimate "celestial compass" for sailors and travelers in the Northern Hemisphere for centuries.</p>
+    </div>
+
+    <div class="card betelgeuse">
+      <h3>Betelgeuse</h3>
+      <p>This massive red supergiant marks the "shoulder" of the constellation Orion. It is famous for its distinct reddish-orange glow and the fact that it is nearing the end of its life. Astronomers believe it could go supernova at any time (within the next 100,000 years), which would make it bright enough to see during the day.</p>
+    </div>
+
+  </div>
+
+</section>
+</section>
+
+<section class="section">
+
+  <h2>NASA Access</h2>
+
+  <div class="card nasa">
+    <h3>NASA Exploration</h3>
+    <p>Explore real missions, images, and discoveries from NASA.</p>
+
+    <button onclick="window.open('https://www.nasa.gov','_blank')">
+      Visit NASA
+    </button>
+  </div>
+
+</section>
+
+</section>
+
+<section class="section" id="discoveries">
+
+  <div class="card discoveries-main">
+    <h2>Some Of Human Discoveries:</h2>
+    <p>Humanity’s journey into the cosmos began with the Vostok and Mercury programs, which launched the first pioneers into orbit. This paved the way for the historic Apollo missions that landed twelve people on the Moon, followed by decades of continuous human presence in low Earth orbit aboard the Space Shuttle, Soyuz, and the International Space Station. Today, we are in a new era of exploration led by missions like Crew Dragon, China’s Shenzhou, and NASA’s Artemis program—which is currently returning humans to the lunar surface as a stepping stone toward the eventual human exploration of Mars.Here are some details about the appolo mission and the Artemis program:</p>
+  </div>
+
+  <div class="card">
+    <img src="apollo image.webp" alt="Apollo 11">
+    <h3>Apollo 11</h3>
+    <p>Apollo 11 was the first space mission to land humans on the Moon in 1969. It carried astronauts Neil Armstrong, Buzz Aldrin, and Michael Collins. Armstrong and Aldrin walked on the Moon while Collins stayed in orbit. It was a major achievement in space exploration history.</p>
+    <a href="https://en.wikipedia.org/wiki/Apollo_11" target="_blank">Learn more</a>
+  </div>
+
+  <div class="card">
+    <img src="artemis image.webp" alt="Artemis Program">
+    <h3>Artemis Program</h3>
+    <p>Artemis II was a NASA mission happened recently that sent astronauts around the Moon and back to Earth. It was the first crewed flight of the Artemis program and tested the Orion spacecraft and its systems in deep space. The mission carried four astronauts and lasted about ten days. It marked an important step in returning humans to the Moon and advancing space exploration.</p>
+    <a href="https://www.nasa.gov/artemis" target="_blank">Learn more</a>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h3>About Us</h3>
+      <p>Inspired by the cosmos.</p>
+      <p>Built for curious minds and explorers.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#planets">Planets</a></li>
+        <li><a href="#stars">Stars</a></li>
+        <li><a href="#discoveries">Discoveries</a></li>
+        <li><a href="https://www.nasa.gov" target="_blank">NASA</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Email: Astryx@email.com</p>
+      <p>Instagram: @Astryx</p>
+    </div>
+<p>Group Members: Rostom Seba,Adam Razouk</p>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Space Explorer</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
